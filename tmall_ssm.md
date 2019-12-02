@@ -1,4 +1,4 @@
-# 项目总结
+# 项目介绍
 ### 项目功能一览
 ![](https://github.com/Rhonin2233/image/blob/master/%E5%9B%BE%E7%89%871.png)
 ### 前台总结
